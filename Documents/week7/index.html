@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Car Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+  <h2>Smart Car Dashboard</h2>
+
+  <div class="screen">
+    <p>Speed: <span id="speed">0</span> km/h</p>
+    <p>Fuel: <span id="fuel">100</span>%</p>
+    <p id="status">Engine Off</p>
+  </div>
+
+  <div class="buttons">
+    <button onclick="startCar()">Start</button>
+    <button onclick="stopCar()">Stop</button>
+    <button onclick="accelerate()">Accelerate</button>
+    <button onclick="brake()">Brake</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
